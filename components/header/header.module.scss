@@ -2,16 +2,16 @@
 @use '../../styles/constants.module.scss';
 
 $links-count: 5;
-$navbar-height: 65px;
+$navbar-height: 4.5em;
 $logo-height-percent: 0.9;
 $burger-side: 45px;
 $burger-bar-height: 2px;
 $burger-bar-margin: 12px;
 $nav-menu-animation-duration: 0.3s;
 $nav-links-animation-duration: 0.5s;
-$links-underline-height: 3px;
+$links-underline-height: 2px;
 $header-background-alpha: 0.7;
-$header-background-blur: 2px;
+$header-background-blur: 5px;
 
 .navbar {
   z-index: 10;
@@ -178,7 +178,7 @@ $header-background-blur: 2px;
       justify-content: space-evenly;
 
       li {
-        padding: 0px;
+        // padding: 0px;
         transform: none;
 
         @for $i from 1 through $links-count {
@@ -189,18 +189,42 @@ $header-background-blur: 2px;
 
         a {
           font-size: 1.5rem;
+          position: relative;
+          overflow: visible;
 
-          &::after {
-            display: block;
-            content: '';
+          // Le before fait l'apparition de la barre horizontale, l'after la 
+          // disparition
+          &::before, &::after {
+            display: inline-block;
+            overflow: visible;
             width: 0px;
+            bottom: -2px;
+            position: absolute;
+            content: '';
             height: $links-underline-height;
             background-color: constants.$secondary-color;
-            transition: all 0.2s ease-in-out;
+            transition: width 0.2s ease-in-out,
+                        opacity 0s 0.2s;
+          }
+
+          &::before {
+            opacity: 1;
+            left: 0px;
+          }
+
+          &::after {
+            right: 0px;
+            opacity: 0;
+          }
+
+          &:hover::before {
+            width: 100%;
+            opacity: 0;
           }
 
           &:hover::after {
             width: 100%;
+            opacity: 1;
           }
         }
       }

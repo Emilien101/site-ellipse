@@ -2,7 +2,7 @@
 
 .card {
   border-radius: constants.$radius-s;
-  box-shadow: 3px 3px 17px 2px rgba(0, 0, 0, 0.5);
+  // box-shadow: 0 0 17px 2px rgba(0, 0, 0, 0.5);
 }
 
 .text-container {
@@ -22,7 +22,6 @@
 
 .card-title {
   margin: 0.6rem 0;
-  text-decoration: underline;
   text-decoration-color: constants.$primary-color;
 }
 

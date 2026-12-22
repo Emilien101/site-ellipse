@@ -29,14 +29,14 @@ export default function Planet() {
   // Variables utilisées pour animer le modèle 3D
   const [springs, api] = useSpring(
     () => ({
-      rotX: 0,
-      rotY: 0,
+      rotX: 0.5,
+      rotY: 0.5,
       rotZ: ZRot[Pathnames.Accueil],
-      posY: -5,
+      posY: -1,
       posZ: 1.5,
-      config: config.molasses,
-    }),
-    []
+      config: { ...config.molasses, precision: 0.0001 },
+  }),
+  []
   );
 
   // Chargement du modèle représentant la planète (mesh + couleurs)
@@ -68,6 +68,7 @@ export default function Planet() {
 
     // Pourcentage de la page scrollée
     const scrollPercent = window.scrollY / (height - window.innerHeight);
+    console.log(scrollPercent);
 
     // On actualise la position de la planète en lançant une animation adaptée
     api.start({
@@ -76,8 +77,28 @@ export default function Planet() {
     });
   }, [api]);
 
+  const init = useCallback(() => {
+    api.start({
+      posY: 0,
+      posZ: 0,
+    });
+  }, [api]);
+
+  // Lancer l'animation au chargement de la page
+  useEffect(() => {
+    // Si le script charge après l'event load
+    if (document.readyState == 'complete') {
+      init();
+      return;
+    }
+
+    window.addEventListener('load', init);
+    return () => window.removeEventListener('load', init);
+  }, [init]);
+
   // Effet de bord permettant d'abonner les callback aux événements correspondants
   useEffect(() => {
+
     window.addEventListener('pointermove', pointerMoveHandler); // Mouvement de la souris
     window.addEventListener('scroll', scrollHandler); // Scroll de la page
 
