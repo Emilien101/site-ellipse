@@ -19,7 +19,6 @@ export default function TextCard({
       className={`${noMargin ? '' : utils['with-margin']} ${styles.card} ${
         styles['text-container']
       }`}
-      style={{ backgroundColor: 'white' }}
     >
       {children}
     </div>
