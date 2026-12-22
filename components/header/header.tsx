@@ -8,7 +8,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 
-import { alegreya } from '../../app/fonts';
+import { title_font, main_font } from '../../app/fonts';
 import Logo from '../../public/images/misc/logo.png';
 import styles from './header.module.scss';
 
@@ -41,7 +41,7 @@ export default function Header() {
           showLinks && styles['navbar__links-shown']
         }`}
       >
-        <ul className={alegreya.className}>
+        <ul className={main_font.className}>
           <li>
             <Link href={Pathnames.Accueil} onClick={() => setShowLinks(false)}>
               Accueil

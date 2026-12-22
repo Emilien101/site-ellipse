@@ -7,7 +7,7 @@ import Footer from '../components/footer/footer';
 import Header from '../components/header/header';
 import ImageDisplayer from '../components/imageDisplayer/imageDisplayer';
 import AppProvider from './appProvider';
-import { poppins } from './fonts';
+import { main_font } from './fonts';
 
 // Métadonnées du site (figureront finalement dans la balise <head>)
 const metadata: Metadata = {
@@ -23,7 +23,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang='fr' className={poppins.className}>
+    <html lang='fr' className={main_font.className}>
       <body>
         <AppProvider>
           <Header />

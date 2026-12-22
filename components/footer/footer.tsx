@@ -3,7 +3,7 @@
  * le bas de page.
  */
 
-import { alegreya } from '../../app/fonts';
+import { title_font } from '../../app/fonts';
 import styles from './footer.module.scss';
 
 export default function Footer() {
@@ -11,10 +11,10 @@ export default function Footer() {
   const year = date.getFullYear();
   return (
     <footer className={styles['footer-container']}>
-      <p className={`${alegreya.className} ${styles.footer__text}`}>
+      <p className={`${title_font.className} ${styles.footer__text}`}>
         Contact : arnaudlmdc [at] gmail.com
       </p>
-      <p className={`${alegreya.className} ${styles.footer__text}`}>
+      <p className={`${title_font.className} ${styles.footer__text}`}>
         © 1854 - {year} Les CD web Ellipse{' '}
         <span className={styles.footer__text__hinc}>hinc</span>
       </p>
