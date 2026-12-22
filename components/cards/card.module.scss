@@ -1,13 +1,16 @@
 @use '../../styles/constants.module.scss';
 
+$bg-color: #FAFAFA;
+
 .card {
   border-radius: constants.$radius-s;
+  background-color: $bg-color;
   // box-shadow: 0 0 17px 2px rgba(0, 0, 0, 0.5);
 }
 
 .text-container {
   padding: 0.5rem;
-  background-color: white;
+  background-color: $bg-color;
 }
 
 .upper-part {

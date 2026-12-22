@@ -4,6 +4,7 @@ import CardTitle from '../../components/cards/cardTitle';
 import ImageCard from '../../components/cards/imageCard';
 import TextCard from '../../components/cards/textCard';
 import PageTitle from '../../components/pageTitle/pageTitle';
+import TimeTable from '../../components/timetable/timetable'
 import timeTableStyles from '../../styles/timetable.module.scss';
 import utils from '../../styles/utils.module.scss';
 
@@ -55,215 +56,8 @@ export default function Mpsi() {
           au tableau, l&apos;expérience montre qu&apos;on en ressort tout de
           même toujours vivant !
         </CardParagraph>
-        <div className={timeTableStyles['timetable-wrapper']}>
-          <table className={timeTableStyles.timetable}>
-            <thead>
-              <tr>
-                <th>HEURE</th>
-                <th>LUNDI</th>
-                <th>MARDI</th>
-                <th>MERCREDI</th>
-                <th>JEUDI</th>
-                <th>VENDREDI</th>
-                <th>SAMEDI</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>8h15 - 9h15</td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.math}`}
-                  >
-                    Maths
-                  </div>
-                </td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.math}`}
-                  >
-                    Maths
-                  </div>
-                </td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.math}`}
-                  >
-                    Maths
-                  </div>
-                </td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.physique}`}
-                  >
-                    Physique
-                  </div>
-                </td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.math}`}
-                  >
-                    Maths
-                  </div>
-                </td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.si}`}
-                  >
-                    TP SI (Groupe 2)
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td>9h15 - 10h15</td>
-              </tr>
-              <tr>
-                <td>10h30 - 11h30</td>
-                <td rowSpan={1}>
-                  <div className={`${timeTableStyles.subject} ${timeTableStyles.physique}`}>
-                    TD Physique / SI
-                  </div>
-                </td>
-                <td rowSpan={2}>
-                  <div className={`${timeTableStyles.subject} ${timeTableStyles.physique}`}>
-                    Physique
-                  </div>
-                </td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.francais}`}
-                  >
-                    Français
-                  </div>
-                </td>
-                <td rowSpan={1}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.rabinage}`}
-                  >
-                    Rabinage
-                  </div>
-                </td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.lv1}`}
-                  >
-                    LV1
-                  </div>
-                </td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.math}`}
-                  >
-                    Maths
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td>11h30 - 12h30</td>
-                <td rowSpan={1}>
-                  <div className={`${timeTableStyles.subject} ${timeTableStyles.physique}`}>
-                    TD Physique / SI
-                  </div>
-                </td>
-                <td rowSpan={1}>
-                  <div className={`${timeTableStyles.subject} ${timeTableStyles.physique}`}>
-                    Chimie
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td>12h30 - 14h00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-              </tr>
-              <tr>
-                <td>14h00 - 15h00</td>
-                <td rowSpan={1}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.info}`}
-                  >
-                    TP Info
-                  </div>
-                </td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.si}`}
-                  >
-                    TP SI (Groupe 1)
-                  </div>
-                </td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.eps}`}
-                  >
-                    Sport
-                  </div>
-                </td>
-                <td></td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.physique}`}
-                  >
-                    TP Physique
-                  </div>
-                </td>
-                <td rowSpan={4}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.composition}`}
-                  >
-                    Composition
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td>15h00 - 16h00</td>
-                <td rowSpan={1}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.info}`}
-                  >
-                    TP Info
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td>16h00 - 17h00</td>
-                <td rowSpan={1}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.info}`}
-                  >
-                    Info
-                  </div>
-                </td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.info}`}
-                  >
-                    Option Info
-                  </div>
-                </td>
-                <td></td>
-                <td></td>
-                <td rowSpan={2}>
-                  <div
-                    className={`${timeTableStyles.subject} ${timeTableStyles.math}`}
-                  >
-                    TD Maths
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td>17h00 - 18h00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+
+        <TimeTable></TimeTable>
       </TextCard>
       {/* Présentation des différentes matières */}
       <ImageCard
@@ -287,14 +81,14 @@ export default function Mpsi() {
         <CardParagraph>
           Les maths seront un nouveau monde en MPSI. Parfois magiques, parfois
           incompréhensibles, elles sont omniprésentes dans la vie d&apos;un
-          Ellispe. Mais pas d&apos;inquiétude ! <b>M. Rax</b> vous montrera la
+          Ellispe. Mais pas d&apos;inquiétude ! <s>M. Rax</s> <b>M. Houkari</b> vous montrera la
           voie…
         </CardParagraph>
       </ImageCard>
       <div className={`${utils.row} ${utils['with-margin']}`}>
         <div className={utils['column-2']}>
           <TextCard noMargin>
-            <CardSubTitle>La Physique-Chimie</CardSubTitle>
+            <CardSubTitle>La Physique(-Chimie)</CardSubTitle>
             <CardParagraph>
               En physique, vous pourrez étudier des pingouins sur des igloos et
               des chevaux attachés devant le saloon en mécanique, et vous

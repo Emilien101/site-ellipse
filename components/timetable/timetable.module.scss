@@ -1,0 +1,106 @@
+@use '../../styles/constants.module.scss';
+
+// Catpuccin frappé
+$math-color: #8caaee;
+$physics-color: #ca9ee6;
+$french-color: #e78284;
+$pe-color: #488e2e;
+$first-langage-color: #99d1db;
+$computer-science-color: #ef9f76;
+$engineering-color: #f4b8e4;
+$rabinage-color: #ea999c;
+$test-color: #a6d189;
+$itc-color: #e5c890;
+$time-color: #949cbb;
+$fg: #303446;
+
+$grid-gap: .3%;
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: $grid-gap;
+  color: $fg;
+  overflow: scroll;
+}
+
+.container .column {
+  grid-template-rows: repeat(12, 1fr);
+  display: grid;
+  gap: $grid-gap;
+  min-width: 120px;
+}
+
+.time, .day {
+  background-color: $time-color;
+}
+
+.container .column > div:not(.twoGroups, .threeGroups),
+.container .column .twoGroups > div ,
+.container .column .threeGroups > div {
+  padding: 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+}
+
+.twoGroups {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $grid-gap;
+}
+
+.threeGroups {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: $grid-gap;
+}
+
+.double {
+  grid-row: span 2;
+}
+
+.quadruple {
+  grid-row: span 4;
+}
+
+.math {
+  background-color: $math-color;
+}
+
+.english {
+  background-color: $first-langage-color;
+}
+
+.si {
+  background-color: $engineering-color;
+}
+
+.french {
+  background-color: $french-color;
+}
+
+.pc {
+  background-color: $physics-color;
+}
+
+.info {
+  background-color: $computer-science-color;
+}
+
+.itc {
+  background-color: $itc-color;
+}
+
+.eps {
+  background-color: $pe-color;
+}
+
+.rabinage {
+  background-color: $rabinage-color;
+}
+
+.test {
+  background-color: $test-color;
+}

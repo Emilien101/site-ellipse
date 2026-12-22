@@ -68,7 +68,6 @@ export default function Planet() {
 
     // Pourcentage de la page scrollée
     const scrollPercent = window.scrollY / (height - window.innerHeight);
-    console.log(scrollPercent);
 
     // On actualise la position de la planète en lançant une animation adaptée
     api.start({
