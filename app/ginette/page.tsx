@@ -16,6 +16,7 @@ import PhotoPiaule from '../../public/images/misc/piaule.jpg';
 import PhotoPotager from '../../public/images/misc/potager.jpg';
 import PhotoRabinage from '../../public/images/misc/rabinage.jpg';
 import PhotoVolley from '../../public/images/misc/volley.jpg';
+import PhotoRaclette from '../../public/images/misc/raclette.jpg'
 
 export default function Ginette() {
   return (
@@ -232,6 +233,20 @@ export default function Ginette() {
               récemment la création d&apos;un potager en permaculture.
             </CardParagraph>
           </ImageCard>
+
+          <TextCard noMargin>
+            
+            <CardSubTitle>Les CD Ragal</CardSubTitle>
+            <CardParagraph>
+              
+              Qui a dit qu&apos;il n&apos;y avait pas d&apos;amourettes en MPSI ?! A Ginette,
+              il y en avait tellement qu&apos;on ne pouvait plus tenir le compte...
+              Heureusement, les CD ragal sont apparus pour chacun soit au courant
+              des derniers potins les plus croustillants de l&apos;Ellipse !
+
+            </CardParagraph>
+
+          </TextCard>
         </div>
         <div className={utils['column-2']}>
           <TextCard noMargin>
@@ -311,6 +326,25 @@ export default function Ginette() {
               </Link>
             </CardParagraph>
           </TextCard>
+          
+          <ImageCard
+            src={PhotoRaclette}
+            alt='Photo de la raclette de classe'
+            caption="L'honorable raclette de classe !"
+            noMargin
+          >
+            <CardSubTitle>Le CD Buffe</CardSubTitle>
+            <CardParagraph>
+              L&apos;hiver n&apos;est pas toujours la période la plus facile en
+              prépa, mais heureusement que le CD Buffe est là !! En plus de servir
+              d&apos;intermédiaire avec les honorables nymphes du réf, il a
+              la <s>difficile</s> et indispensable tâche d&apos;organiser les raclettes de classe.
+              Ce n&apos;est pas toujours facile d&apos;aller voir la DVE pour demander une date,
+              heureusement qu&apos;il est là !
+            </CardParagraph>
+          
+          </ImageCard>
+          
           <TextCard noMargin>
             <CardSubTitle>Le CD RDT</CardSubTitle>
             <CardParagraph>
