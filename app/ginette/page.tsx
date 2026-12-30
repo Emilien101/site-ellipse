@@ -182,7 +182,7 @@ export default function Ginette() {
             <CardSubTitle>Les CD Matière</CardSubTitle>
             <CardParagraph>
               Liens indispensables entre les élèves et les professeurs, les CD
-              matières sont les bras droits du CDT. Spécialistes d&apos;une
+              matières sont les bras droits de la CDT. Spécialistes d&apos;une
               seule matière, ils l&apos;assistent dans l&apos;organisation des
               khôlles, transmettent des documents des professeurs aux élèves,
               distribuent parfois les copies corrigées, ou préviennent
@@ -235,16 +235,16 @@ export default function Ginette() {
         </div>
         <div className={utils['column-2']}>
           <TextCard noMargin>
-            <CardSubTitle>Le CDT</CardSubTitle>
+            <CardSubTitle>La CDT</CardSubTitle>
             <CardParagraph>
-              Éminent membre du bural, le rôle du CDT est indispensable.
-              C&apos;est lui qui organise, chaque semaine, le programme des
+              Éminente membre du bural, le rôle de la CDT est indispensable.
+              C&apos;est elle qui organise, chaque semaine, le programme des
               khôlles de la classe, au grand bonheur de tous ses camarades, qui
-              ne manquent jamais de le remercier pour son travail pas toujours
+              ne manquent jamais de la remercier pour son travail pas toujours
               facile... Spécialiste des problèmes d&apos;optimisation complexes,
-              c&apos;est à lui de prendre le relais lorsque sa machine se noie
+              c&apos;est à elle de prendre le relais lorsque sa machine se noie
               sous les contraintes horaires, les rattrapages et les déplacements
-              de créneaux inattendus. Il est toujours là pour s&apos;assurer
+              de créneaux inattendus. Elle est toujours là pour s&apos;assurer
               qu&apos;aucun malheureux élève n&apos;ait une khôlle en moins par
               rapport aux autres (quelle injustice !). Cela peut certes sembler
               une grande charge pour un élève, mais ce rôle illustre très bien
