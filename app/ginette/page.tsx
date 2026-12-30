@@ -17,6 +17,7 @@ import PhotoPotager from '../../public/images/misc/potager.jpg';
 import PhotoRabinage from '../../public/images/misc/rabinage.jpg';
 import PhotoVolley from '../../public/images/misc/volley.jpg';
 import PhotoRaclette from '../../public/images/misc/raclette.jpg'
+import PhotoAperal from '../../public/images/misc/aperal.jpg'
 
 export default function Ginette() {
   return (
@@ -215,6 +216,21 @@ export default function Ginette() {
               !
             </CardParagraph>
           </TextCard>
+
+          <TextCard noMargin>
+            
+            <CardSubTitle>Les CD Ragal</CardSubTitle>
+            <CardParagraph>
+              
+              Qui a dit qu&apos;il n&apos;y avait pas d&apos;amourettes en MPSI ?! A Ginette,
+              il y en avait tellement qu&apos;on ne pouvait plus tenir le compte...
+              Heureusement, les CD ragal sont apparus pour que tous soient au courant
+              des potins les plus croustillants de l&apos;Ellipse !
+
+            </CardParagraph>
+
+          </TextCard>
+
           <ImageCard
             noMargin
             src={PhotoPotager}
@@ -235,18 +251,25 @@ export default function Ginette() {
           </ImageCard>
 
           <TextCard noMargin>
-            
-            <CardSubTitle>Les CD Ragal</CardSubTitle>
+            <CardSubTitle>Le CD Web</CardSubTitle>
             <CardParagraph>
-              
-              Qui a dit qu&apos;il n&apos;y avait pas d&apos;amourettes en MPSI ?! A Ginette,
-              il y en avait tellement qu&apos;on ne pouvait plus tenir le compte...
-              Heureusement, les CD ragal sont apparus pour chacun soit au courant
-              des derniers potins les plus croustillants de l&apos;Ellipse !
-
+              À quoi peut-il bien servir ?{' '}
+              <Link href='https://www.youtube.com/watch?v=xvFZjo5PgG0'>
+                Peut-être à ça.
+              </Link>
             </CardParagraph>
-
           </TextCard>
+
+          <TextCard noMargin>
+            <CardSubTitle>Le CD RDT</CardSubTitle>
+            <CardParagraph>
+              Le dernier, mais pas le moindre, n&apos;oublions pas le CD Rien Du
+              Tout ! Malgré un statut avéré d&apos;emploi fictif, ce titre est
+              reconnu par l&apos;éminent préfet et l&apos;ensemble de
+              l&apos;Ellipse.
+            </CardParagraph>
+          </TextCard>
+
         </div>
         <div className={utils['column-2']}>
           <TextCard noMargin>
@@ -302,6 +325,23 @@ export default function Ginette() {
               soit.
             </CardParagraph>
           </ImageCard>
+
+          <ImageCard
+            src={PhotoAperal}
+            alt="Photo de l'Ellipse en apéral"
+            caption="L'Ellipse en apéral"
+            noMargin
+          >
+            <CardSubTitle>Les CD Apéral</CardSubTitle>
+            <CardParagraph>
+            
+              Que serait Ginette sans ses élèves soudés ? Et comment souder des élèves
+              sans l&apos;aide des CD Apéral, chargés d&apos;organiser ces moments de convivialité
+              qui font de l&apos;Ellipse la classe la plus fun de la BJ ?
+
+            </CardParagraph>
+          </ImageCard>
+
           <TextCard noMargin>
             <CardSubTitle>Le CD Hug</CardSubTitle>
             <CardParagraph>
@@ -315,15 +355,6 @@ export default function Ginette() {
               CD Hug, les câlins sont aussi une manière de célébrer les moments
               de joie et les victoires (telle que celle de l&apos;Ellipse à un
               match de volley contre les sigmas…).
-            </CardParagraph>
-          </TextCard>
-          <TextCard noMargin>
-            <CardSubTitle>Le CD Web</CardSubTitle>
-            <CardParagraph>
-              À quoi peut-il bien servir ?{' '}
-              <Link href='https://www.youtube.com/watch?v=xvFZjo5PgG0'>
-                Peut-être à ça.
-              </Link>
             </CardParagraph>
           </TextCard>
           
@@ -343,17 +374,7 @@ export default function Ginette() {
               heureusement qu&apos;il est là !
             </CardParagraph>
           
-          </ImageCard>
-          
-          <TextCard noMargin>
-            <CardSubTitle>Le CD RDT</CardSubTitle>
-            <CardParagraph>
-              Le dernier, mais pas le moindre, n&apos;oublions pas le CD Rien Du
-              Tout ! Malgré un statut avéré d&apos;emploi fictif, ce titre est
-              reconnu par l&apos;éminent préfet et l&apos;ensemble de
-              l&apos;Ellipse.
-            </CardParagraph>
-          </TextCard>
+          </ImageCard>          
         </div>
       </div>
     </>

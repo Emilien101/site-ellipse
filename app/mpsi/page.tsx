@@ -5,7 +5,6 @@ import ImageCard from '../../components/cards/imageCard';
 import TextCard from '../../components/cards/textCard';
 import PageTitle from '../../components/pageTitle/pageTitle';
 import TimeTable from '../../components/timetable/timetable'
-import timeTableStyles from '../../styles/timetable.module.scss';
 import utils from '../../styles/utils.module.scss';
 
 import PhotoBadminton from '../../public/images/misc/badminton.jpg';
@@ -13,6 +12,7 @@ import PhotoAnglais from '../../public/images/misc/elizabeth.jpg';
 import PhotoMemeMaths from '../../public/images/misc/purity.png';
 import PhotoSalleZ from '../../public/images/misc/salle_pale.jpg';
 import PhotoSchemaBloc from '../../public/images/misc/si.jpg';
+import PhotoTpAzoteLiquide from '../../public/images/misc/tp_azotte_liquide.jpg'
 
 export default function Mpsi() {
   return (
@@ -87,7 +87,12 @@ export default function Mpsi() {
       </ImageCard>
       <div className={`${utils.row} ${utils['with-margin']}`}>
         <div className={utils['column-2']}>
-          <TextCard noMargin>
+          <ImageCard 
+            src={PhotoTpAzoteLiquide}
+            alt='Photo du TP azote liquide'
+            caption='Casti qui vit sa meilleure vie en TP azote liquide'
+            noMargin
+          >
             <CardSubTitle>La Physique(-Chimie)</CardSubTitle>
             <CardParagraph>
               En physique, vous pourrez étudier des pingouins sur des igloos et
@@ -109,7 +114,7 @@ export default function Mpsi() {
               témoignent. N&apos;empêche, vous étudierez quand même quelques
               chapitres savamment répartis entre de gros morceaux de physique.
             </CardParagraph>
-          </TextCard>
+          </ImageCard>
           <TextCard noMargin>
             <CardSubTitle>L&apos;informatique</CardSubTitle>
             <CardParagraph>
